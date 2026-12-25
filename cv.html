@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<!-- The source of assets/shengbo-wang-cv.pdf. Papers come from js/content.js.
+     To renew the PDF, open this page and print it to PDF (A4, no headers). -->
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Shengbo Wang, curriculum vitae</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400..500&family=Ysabeau:wght@300..700&display=swap">
+<style>
+@page { size: A4; margin: 15mm 17mm; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font: 400 10.6pt/1.38 Ysabeau, "Gill Sans", sans-serif; font-feature-settings: "lnum"; color: #13201a; background: #fff; max-width: 176mm; margin: 0 auto; }
+@media screen { body { padding: 12mm 4mm; } }
+header { display: flex; justify-content: space-between; align-items: end; gap: 8mm; padding-bottom: 3mm; border-bottom: 1.6pt solid #0a6b4b; }
+h1 { font-weight: 500; font-size: 23pt; line-height: 1; } header p { margin-top: 1.5mm; } header div:last-child { text-align: right; }
+a { color: inherit; text-decoration: none; }
+section { display: grid; grid-template-columns: 29mm 1fr; column-gap: 5mm; margin-top: 5.5mm; }
+h2 { font-weight: 600; font-size: 11.6pt; line-height: 1.25; color: #0a6b4b; break-after: avoid; }
+.row { display: flex; justify-content: space-between; gap: 6mm; break-inside: avoid; } .row + .row, .job + .job { margin-top: 1mm; } .job + .job { margin-top: 2.6mm; } .job { break-inside: avoid; }
+.row time, i { font-family: "EB Garamond", Garamond, serif; font-style: italic; font-size: 11.6pt; } .row time { white-space: nowrap; color: #0a6b4b; }
+b { font-weight: 650; } ol { list-style: none; } li { break-inside: avoid; margin-top: 1.7mm; } h3 { font-size: 10.6pt; font-weight: 600; margin-top: 2.5mm; break-after: avoid; }
+</style>
+<script src="js/content.js"></script>
+</head>
+<body>
+<header><div><h1>Shengbo Wang</h1><p>Postdoctoral researcher, Earlham Institute</p></div><div><a href="mailto:shnbo.wang@foxmail.com">shnbo.wang@foxmail.com</a><br><a href="https://orcid.org/0000-0003-2447-166X">ORCID 0000-0003-2447-166X</a><br><a href="https://scholar.google.com/citations?user=4Kdt5eQAAAAJ">Google Scholar</a></div></header>
+<section><h2>Positions</h2><div>
+<div class="job"><div class="row"><b>Postdoctoral researcher</b><time>Present</time></div>Earlham Institute. Closed-loop scientific discovery through uncertainty quantification; variant effect prediction.</div>
+<div class="job"><div class="row"><b>Visiting scholar</b><time>May 2023 to June 2024</time></div>Intelligent Computing System Lab, Australian Artificial Intelligence Institute, University of Technology Sydney. Participated in “Deep Reinforcement Learning for Cooperative Joint Control”.</div>
+<div class="job"><div class="row"><b>Intern</b><time>October 2019 to May 2020</time></div>HUST Industrial Tech Research Institute, Guangdong. VFH-based autonomous obstacle avoidance; cooperative control for unmanned aerial vehicles and surface vessels.</div>
+</div></section>
+<section><h2>Education</h2><div>
+<div class="job"><div class="row"><b>PhD in Computer Science and Technology</b><time>2020 to 2026</time></div>School of Computer Science and Engineering, University of Electronic Science and Technology of China (UESTC), Chengdu. Thesis: Safe Adaptive Control and Learning-Based Optimization for Uncertain Dynamical Systems.</div>
+<div class="job"><div class="row"><b>BE in Automation</b><time>2016 to 2020</time></div>School of Artificial Intelligence and Automation, Huazhong University of Science and Technology (HUST), Wuhan. GPA 3.90/4.00, ranked 6th of 76.</div>
+</div></section>
+<section><h2>Awards and honours</h2><div>
+<div class="row"><span>Outstanding Doctoral Dissertation Award (top 5% of PhD graduates), UESTC</span><time>May 2026</time></div>
+<div class="row"><span>Seal of Excellence, MSCA Postdoctoral Fellowships (94.2/100)</span><time>February 2026</time></div>
+<div class="row"><span>Silver Reviewer Award, ICML</span><time>2026</time></div>
+<div class="row"><span>Outstanding Doctoral Graduate Award, UESTC and Sichuan Province</span><time>December 2025</time></div>
+<div class="row"><span>Second Prize of Academic Scholarship, UESTC (£1,500)</span><time>2024</time></div>
+<div class="row"><span>Doctoral Academic Support Program Award, UESTC (£20,000)</span><time>November 2023</time></div>
+<div class="row"><span>First Prize of Academic Scholarship, UESTC (£2,000 each)</span><time>2021, 2022, 2023</time></div>
+<div class="row"><span>Outstanding Undergraduate Graduate Award, HUST</span><time>June 2020</time></div>
+<div class="row"><span>Excellent Undergraduate Graduation Project Award, Hubei Province</span><time>June 2020</time></div>
+</div></section>
+<section><h2>Academic service</h2><div>More than 50 reviews for 10 journals and four leading AI conferences. <b>Programme committees:</b> ICLR 2025 and 2026, AAAI 2026, ICML 2026, NeurIPS 2026. <b>Journals:</b> IEEE Transactions on Automatic Control; Cybernetics; Evolutionary Computation; Industrial Electronics; Information Forensics and Security; Neural Networks and Learning Systems; and Systems, Man, and Cybernetics. IEEE/ASME Transactions on Mechatronics. Knowledge-Based Systems. Neural Networks.</div></section>
+<section><h2>Publications</h2><div id="pubs"></div></section>
+<script>
+(function () {
+  var D = window.SITE, box = document.getElementById("pubs"), p = document.createElement("p"); p.textContent = "More than 20 peer-reviewed papers, 13 as first author. 727 citations on Google Scholar, 23 December 2026."; box.append(p);
+  [["Conference papers", function (x) { return x.kind === "inproceedings"; }], ["Journal papers and preprints", function (x) { return x.kind !== "inproceedings"; }]].forEach(function (g) {
+    var h = document.createElement("h3"), ol = document.createElement("ol"); h.textContent = g[0];
+    D.publications.filter(g[1]).forEach(function (x) {
+      var li = document.createElement("li"), a = document.createElement(Object.keys(x.links).length ? "a" : "span"), v = document.createElement("i");
+      x.authors.forEach(function (n, i) { if (i) li.append(", "); var e = document.createElement(n === D.name ? "b" : "span"); e.textContent = n; li.append(e); });
+      if (a.tagName === "A") a.href = x.links.Paper || x.links.arXiv; a.textContent = x.title; v.textContent = x.venue; li.append(". ", a, ". ", v, ", " + x.year + "."); ol.append(li);
+    }); box.append(h, ol);
+  });
+})();
+</script>
+</body>
+</html>

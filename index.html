@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shengbo Wang</title>
+<meta name="description" content="Enabling AI systems to make reliable decisions. Shengbo Wang develops closed-loop AI systems that formulate hypotheses from knowledge, decide what to do next, learn from real-world feedback, and assess the reliability of their own conclusions.">
+<meta property="og:title" content="Shengbo Wang">
+<meta property="og:description" content="Enabling AI systems to make reliable decisions.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+  try { var t = localStorage.getItem("colours"); if (t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,400..500&family=Ysabeau:wght@300..700&display=swap">
+<link rel="stylesheet" href="css/style.css?v=49">
+<script defer src="js/content.js?v=49"></script>
+<script defer src="js/notes.js?v=49"></script>
+<script defer src="js/orbit.js?v=49"></script>
+<script defer src="js/lede.js?v=49"></script>
+<script defer src="js/morph.js?v=49"></script>
+<script defer src="js/closing.js?v=49"></script>
+<script defer src="js/site.js?v=49"></script>
+</head>
+<body>
+<a class="skip" href="#news">Skip to content</a>
+
+<header class="bar">
+  <a class="home" href="#top"><b>Shengbo Wang</b><span class="role" data-role></span></a>
+  <nav aria-label="Main">
+    <a href="#news">News</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#open">Collaborate</a>
+    <button type="button" class="theme" aria-label="Switch between day and night colours">
+      <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-text">
+    <h1 class="lede">Enabling AI systems to make reliable decisions.</h1>
+    <p class="sum">I work on developing closed-loop AI systems that formulate hypotheses from knowledge, decide what to do next, learn from real-world feedback, and assess the reliability of their own conclusions. My research draws on Bayesian methods and uncertainty quantification, spanning scientific discovery, robotic control, and foundation models.</p>
+    <ul class="links" data-links></ul>
+  </div>
+  <figure class="hero-fig">
+    <canvas class="orbit" role="img" aria-label="A spiral orbit made of many fine coloured lines. The lines spread apart at its outer edge and come together into black behind it, and each turn reaches further than the last"></canvas>
+    <canvas class="notes" aria-hidden="true"></canvas>
+    <button type="button" class="mark" data-say="known" aria-pressed="false" aria-label="From what we know"></button>
+    <button type="button" class="mark" data-say="next" aria-pressed="false" aria-label="To what we seek to know"></button>
+    <button type="button" class="mark" data-say="world" aria-pressed="false" aria-label="In an uncertain world"></button>
+  </figure>
+</div>
+
+<main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="g-safety" viewBox="0 0 24 24"><path d="M12 2.4 20 5.3v6.1c0 5-3.3 8.5-8 10.2-4.7-1.7-8-5.2-8-10.2V5.3z"/><circle class="dot" cx="12" cy="11.5" r="2.7"/></symbol><symbol id="g-optimality" viewBox="0 0 24 24"><path d="M2 20.5c3.5 0 4-7 6.5-7 2 0 2.5 2 3.5 2 2 0 2-10 4.5-10S19 20.5 22 20.5"/><circle class="dot" cx="16.4" cy="5.5" r="2.7"/></symbol><symbol id="g-efficiency" viewBox="0 0 24 24"><circle class="pt" cx="4" cy="4" r="1.15"/><circle class="pt" cx="12" cy="4" r="1.15"/><circle class="pt" cx="20" cy="4" r="1.15"/><circle class="pt" cx="4" cy="12" r="1.15"/><circle class="dot" cx="12" cy="12" r="2.9"/><circle class="pt" cx="20" cy="12" r="1.15"/><circle class="pt" cx="4" cy="20" r="1.15"/><circle class="pt" cx="12" cy="20" r="1.15"/><circle class="pt" cx="20" cy="20" r="1.15"/></symbol></svg>
+  <section id="news" class="news wrap">
+    <h2>News</h2>
+    <ol data-news></ol>
+  </section>
+
+  <section id="research" class="systems wrap">
+    <h2>The AI decision loop</h2>
+    <div class="theatre">
+      <canvas class="morph" role="img" aria-label="Coloured points that travel round a closed loop. Choosing a system rearranges them into a robot arm, a language model choosing words, or a protein"></canvas>
+      <div class="picker" role="group" aria-label="Systems, from past to present">
+        <button type="button" data-show="0" aria-pressed="false">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 57h24M13 57v-7h14v7M20 50V41M20 35 33 16M39 14l11 13"/><circle cx="20" cy="38" r="4"/><circle cx="36" cy="12" r="4"/><path d="m46 33 5-5 7 1M51 28l6-6"/><circle class="hot" cx="55" cy="39" r="3.4"/></svg>
+          <span><b>Robotics and control</b><i>Learning from mathematics</i></span>
+        </button>
+        <button type="button" data-show="1" aria-pressed="false">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 32C22 32 20 12 30 12M12 32C22 32 20 52 30 52M35 12h12M35 52h8"/><path class="hotline" d="M12 32h18M35 32h23"/><circle cx="8" cy="32" r="4"/></svg>
+          <span><b>Machine learning and LLMs</b><i>Learning from humans</i></span>
+        </button>
+        <button type="button" data-show="2" aria-pressed="false">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M9.2 39.2L8.4 40.3L8.0 41.7L7.9 43.2L8.2 44.8L8.8 46.5L9.9 48.2L11.3 49.7L13.0 51.0L15.0 52.1L17.1 52.9L19.4 53.3L21.7 53.3L23.9 53.0L26.1 52.3L28.0 51.2L29.8 49.8L31.2 48.0L32.3 46.1L33.0 43.9L33.3 41.7L33.3 39.4L32.9 37.1L32.1 35.0L31.0 33.0L29.7 31.3L28.2 29.9L26.5 28.8L24.8 28.2L23.2 27.9L21.7 28.0L20.3 28.4L19.2 29.2L18.4 30.3L18.0 31.7L17.9 33.2L18.2 34.8L18.8 36.5L19.9 38.2L21.3 39.7L23.0 41.0L25.0 42.1L27.1 42.9L29.4 43.3L31.7 43.3L33.9 43.0L36.1 42.3L38.0 41.2L39.8 39.8L41.2 38.0L42.3 36.1L43.0 33.9L43.3 31.7L43.3 29.4L42.9 27.1L42.1 25.0L41.0 23.0L39.7 21.3L38.2 19.9L36.5 18.8L34.8 18.2L33.2 17.9L31.7 18.0L30.3 18.4L29.2 19.2L28.4 20.3L28.0 21.7L27.9 23.2L28.2 24.8L28.8 26.5L29.9 28.2L31.3 29.7L33.0 31.0L35.0 32.1L37.1 32.9L39.4 33.3L41.7 33.3L43.9 33.0L46.1 32.3L48.0 31.2L49.8 29.8L51.2 28.0L52.3 26.1L53.0 23.9L53.3 21.7L53.3 19.4L52.9 17.1L52.1 15.0L51.0 13.0L49.7 11.3L48.2 9.9L46.5 8.8L44.8 8.2L43.2 7.9L41.7 8.0L40.3 8.4L39.2 9.2"/><circle class="hot" cx="39.8" cy="39.8" r="4.2"/></svg>
+          <span><b>Molecular foundation models</b><i>Learning from life</i></span>
+        </button>
+      </div>
+      <ul class="dims" aria-label="What each decision is held to">
+        <li>
+          <svg class="glyph" aria-hidden="true"><use href="#g-safety"/></svg>
+          <h3>Safety</h3>
+          <div class="swap">
+            <p data-scene="3">Does the agent stop, or ask, when it is out of its depth?</p>
+            <p data-scene="0">Can it learn without ever leaving the safe region?</p>
+            <p data-scene="1">Does it know when it should not answer?</p>
+            <p data-scene="2">When is a predicted effect too uncertain to act on?</p>
+          </div>
+        </li>
+        <li>
+          <svg class="glyph" aria-hidden="true"><use href="#g-optimality"/></svg>
+          <h3>Optimality</h3>
+          <div class="swap">
+            <p data-scene="3">Is each experiment the most informative one available?</p>
+            <p data-scene="0">How close is it to the best controller for the task?</p>
+            <p data-scene="1">Is the likely answer also the right one?</p>
+            <p data-scene="2">Which variants are worth testing first?</p>
+          </div>
+        </li>
+        <li>
+          <svg class="glyph" aria-hidden="true"><use href="#g-efficiency"/></svg>
+          <h3>Data-efficiency</h3>
+          <div class="swap">
+            <p data-scene="3">How few turns of the loop lead to a sound claim?</p>
+            <p data-scene="0">How few trials on real hardware are enough?</p>
+            <p data-scene="1">How much feedback does it take to improve?</p>
+            <p data-scene="2">What can be learned from a handful of assays?</p>
+          </div>
+        </li>
+      </ul>
+      <svg class="wires" aria-hidden="true"><path/><circle r="5"/></svg>
+    </div>
+  </section>
+
+  <section id="publications" class="pubs wrap">
+    <div class="pubs-side">
+      <h2>Publications</h2>
+      <table class="matrix" data-matrix></table>
+      <p class="count"><span data-count role="status"></span> <button type="button" data-clear>Show all</button></p>
+    </div>
+    <ol class="list" data-pubs></ol>
+  </section>
+
+</main>
+
+<footer id="open" class="closing">
+  <canvas aria-hidden="true"></canvas>
+  <div class="wrap">
+    <h2>Open to collaboration and opportunities</h2>
+    <div class="opening"></div>
+    <div class="offers">
+      <p>If you're working on similar problems, I'd love to hear from you. I'm also open to new research opportunities in AI for science, uncertainty quantification, and reliable decision-making. You can learn more about me in my <a href="assets/shengbo-wang-cv.pdf">CV</a>.</p>
+    </div>
+  </div>
+</footer>
+<noscript><p class="wrap">Publications and figures on this page need JavaScript.</p></noscript>
+</body>
+</html>
