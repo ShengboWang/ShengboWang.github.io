@@ -96,7 +96,7 @@
 
   /* 4. The loop: a ring of points, wide where doubt is large (after new
         hypotheses) and narrow once an experiment has been absorbed. */
-  var NODES = [["Hypothesise", "language models", 0, -1.18], ["Predict", "molecular models", 0.78, -0.05], ["Experiment", "robotics and control", 0, 1.05], ["Update", "uncertainty", -0.82, -0.05]];
+  var NODES = [["Hypothesise", "knowledge & data", 0, -1.18], ["Decide", "predict & plan", 0.93, -0.05], ["Experiment", "real-world feedback", 0, 1.05], ["Update", "belief & uncertainty", -1.02, -0.05]];
   var off = []; for (var o = 0; o < N; o++) { var u1 = (o * 0.754877 + 0.13) % 1, u2 = (o * 0.569840 + 0.37) % 1; off.push(Math.sqrt(-2 * Math.log(1 - u1 * 0.91)) * Math.cos(6.283 * u2)); }
   function circuit(time) {
     for (var i = 0; i < N; i++) {
